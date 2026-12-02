@@ -25,7 +25,6 @@ if (navbtn && menu) {
 }
 
 
-
 const cartoes = document.querySelector('#cartoes');
 const niveis = { 1: 'Membro', 2: 'Prata', 3: 'Ouro' };
 
