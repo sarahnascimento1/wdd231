@@ -1,0 +1,42 @@
+@media (min-width: 641px) {
+
+
+        #secao {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr);
+                justify-content: center;
+                padding-inline: 1rem;
+                max-width: none;
+
+                }
+
+        .card-lugar {
+
+                max-width: none;
+                margin: 1rem;
+
+                display: grid;
+                grid-template-columns: minmax(100px, 40%) minmax(0, 1fr);
+                grid-template-rows: auto auto 1fr;
+                align-content: stretch;
+                grid-template-areas:
+                        "imagem titulo"
+                        "imagem subtitulo"
+                        "imagem descricao"
+                        "imagem botao";
+
+
+
+        }
+
+        .imagem-lugar img {
+                height: 100%;
+        }
+
+        .imagem-lugar img:hover {
+                transform: scale(1.08);
+                filter: brightness(1.05);
+        }
+
+        
+}

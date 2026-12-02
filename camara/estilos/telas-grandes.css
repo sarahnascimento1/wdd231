@@ -1,4 +1,4 @@
-@media (min-width: 936px) {
+@media (min-width: 1025px) {
 
 
     header img {
@@ -105,5 +105,38 @@
     .layout {
         margin-top: -3rem;
     }
+
+    .card-lugar {
+
+    grid-template-columns: minmax(0, 1fr);   
+    grid-template-rows: auto auto auto 1fr;
+    align-content: start;
+    grid-template-areas:
+        "imagem"
+        "titulo"
+        "subtitulo"
+        "descricao"
+        "botao";
+
+    }
+
+    #secao {
+    
+        grid-template-columns: 1fr 1fr 1fr;
+        margin: 0rem 1rem 0rem 1rem;
+    }
+
+    .imagem-lugar {
+        overflow: hidden;
+    }
+
+    .imagem-lugar img {
+        transition: transform 0.4s ease, filter 0.4s ease;
+        height: 200px;
+        min-height: 0;
+        
+
+    }
+
 
 }

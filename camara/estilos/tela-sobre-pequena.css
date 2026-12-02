@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sobre h1 {
+    text-align: left;
+    color: #7a3806;
+    border-left: 5px solid #bda01f;
+    padding-left: 0.5rem;
+    margin-left: 3rem;
+}
+
+.info, .visita {
+    display: block;
+    font-size: 1.4rem;
+    text-align: left;
+    margin-left: 2rem;
+    font-weight: 600;
+    padding: 1rem;
+
+}
+
+.visita {
+    text-align: center;
+    font-weight: 400;
+}
+
+#secao {
+    display: grid;
+    grid-template-columns: minmax(0, 400px);
+    justify-content: center;
+    padding-inline: 1rem;
+    
+}
+
+
+.card-lugar {
+
+    margin: 1rem 0;
+    border: 2px solid #ac4a00;
+    background-color: #eee;
+    border-radius: 10px;
+    background-color: beige;
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
+    align-content: start;
+    grid-template-areas:
+        "imagem"
+        "titulo"
+        "subtitulo"
+        "descricao"
+        "botao";
+
+    overflow: hidden;
+
+}
+
+
+
+.titulo-lugar {
+    margin: 0.9rem 20px; 
+    grid-area: titulo;  
+    text-align: left; 
+}
+
+.imagem-lugar {
+    grid-area: imagem;
+    min-height: 0;
+}
+
+.imagem-lugar img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    grid-area: imagem;
+    object-fit: cover;
+    
+}
+
+.subtitulo-lugar {
+    margin: 0.2rem 20px;
+    grid-area: subtitulo;
+    color: #002930;
+    font-size: 1.2rem;
+    font-weight: 500;
+
+  
+
+}
+
+.descricao-lugar {
+    margin: 1rem;
+    grid-area: descricao;
+    font-family: "Roboto", sans-serif;
+    color: #002930;
+}
+
+.botao-lugar {
+    grid-area: botao;
+    justify-self: start ;
+    margin: 0 1rem 1rem;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 90px;
+    background-color: #ac4a00;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+

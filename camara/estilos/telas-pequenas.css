@@ -139,7 +139,7 @@ main h1 {
     margin: 2rem;
 }
 
-/* página inicial camara: */
+/* aqui é da página inicial camara: */
 
 .hero {
     position: relative;
@@ -688,6 +688,7 @@ dialog {
     text-align: left;
     border: 2px solid #ac4a00;
 }
+
 
 .fechar {
     padding: 0.5rem;
