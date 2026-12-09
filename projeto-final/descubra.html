@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de itens favoritos do usuário</title>
+    <meta name="description" content="WDD 231: Desenvolvimento Frontend para Web I, projeto final">
+    <meta name="author" content="Sarah Nascimento">
+    <meta property="og:title" content="Desenvolvimento Frontend">
+    <meta property="og:description"
+        content="Página de itens favoritados pelo usuario de acordo com o clima atual da cidade escolhida">
+    <meta property="og:image" content="https://sarahnascimento1.github.io/wdd231/imagens/logo.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <link rel="icon" href="./imagens/favicon.ico">
+    <link rel="stylesheet" href="./estilo/tela-pequena.css">
+    <link rel="stylesheet" href="./estilo/tela-media.css">
+    <link rel="stylesheet" href="./estilo/tela-grande.css">
+
+
+    <script type="module" src="./scripts/favoritos.js"></script>
+    <script type="module" src="./scripts/descubra.js"></script>
+    <script src="./scripts/data-menu.js" defer></script>
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="marca">
+           <a href="index.html"><img src="./imagens/logo.png" alt="icone de logo do site"></a> 
+
+        </div>
+
+        <button id="ham-btn" class="hamburguer" aria-label="Abrir menu" aria-expanded="false"
+            aria-controls="menu-principal"></button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sugestoes.html">Sugestões</a></li>
+                <li><a href="descubra.html" aria-current="page">Descubra</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="descubra">
+            <h1>Vista-se de Acordo com o seu dia!</h1>
+            <p>Descubra combinações de roupas que acompanham o clima e combinam com seu estilo.</p>
+        </section>
+
+        <section class="formulario-estilo">
+            <h2>Descubra o seu estilo</h2>
+
+            <form id="estilo-form">
+
+                <fieldset>
+                    <legend>Qual é o seu estilo?</legend>
+
+                    <label>
+                        <input type="radio" name="estilo" value="casual" required>Casual
+                    </label>
+
+                    <label> 
+                        <input type="radio" name="estilo" value="esportivo" required>Esportivo
+                    </label>
+
+                    <label>
+                        <input type="radio" name="estilo" value="romantico" required>Romântico
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Para qual ocasião?</legend>
+
+                    <label>
+                        <input type="radio" name="ocasiao" value="dia a dia" required>
+                        Dia a Dia
+                    </label>
+
+                    <label>
+                        <input type="radio" name="ocasiao" value="trabalho" required>Trabalho ou Estudos
+                    </label>
+
+                    <label>
+                        <input type="radio" name="ocasiao" value="passeio" required>Passeio
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quais cores você prefere?</legend>
+
+                    <label>
+                        <input type="radio" name="cores" value="neutras" required>
+                        Cores Neutras
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cores" value="vibrantes" required>
+                        Cores Vibrantes
+                    </label>
+
+                    <label>
+                        <input type="radio" name="cores" value="pasteis" required>
+                        Tons Pastéis
+                    </label>
+
+                    <button type="submit" class="btn-descobrir">Descobrir meu look</button>
+                </fieldset>
+            </form>
+
+        </section>
+
+        <section id="resultado" class="resultado resultado-look" hidden>
+           
+            <div id="conteudo-result"></div>
+        </section>
+
+
+        <section class="favoritos">
+            <h2>Seus favoritos</h2>
+            
+            <section id="lista-favoritos"></section>
+        </section>
+       
+    </main>
+
+    <footer>
+        <p>© <span id="anoAtual"></span> Life by Weather | Sarah Nascimento | São Paulo</p>
+        <p>Última modificação:<span id="ultimaModificacao"></span></p>
+        <ul class="rede">
+            <li>
+                <a href="https://www.youtube.com/watch?v=_An_dlVOGfA" target="_blank" rel="noopener noreferrer"
+                    aria-label="Assistir no YouTube">
+                    <img class="icone" src="imagens/youtube.svg" alt="">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+
+</html>

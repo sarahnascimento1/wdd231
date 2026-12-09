@@ -1,0 +1,68 @@
+@media (min-width: 641px) {
+    .cartoes {
+            grid-template-columns: 1fr 1fr;
+        }
+    
+        .vestir,
+        .comida,
+        .lugar {
+            height: auto;
+        }
+    
+        #paletas {
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+    
+        .cartao-estacao {
+            padding: 2rem 1rem;
+            font-size: 1.3rem;
+        }
+    
+        .conteudo {
+            grid-template-columns: 1fr;
+        }
+    
+        .esquerda {
+            max-width: none;
+        }
+    
+        #clima-atual {
+            order: -1;
+            width: auto;
+            margin: 0;
+            position: static;
+        }
+    
+        .busca input {
+            min-width: 0;
+            width: min(100%, 400px);
+        }
+
+        .cartoes {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .cartao-estacao {
+            padding: 2rem 1rem;
+            font-size: 1.3rem;
+        }
+
+        .busca input {
+            width: min(100%, 400px);
+        }
+
+        .btn-descobrir {
+            width: 400px;
+            max-width: 100%;
+        }
+
+        .mais-opcoes .grade-look {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        #conteudo-result>p {
+            font-size: 1.4rem;
+        }
+}
+    

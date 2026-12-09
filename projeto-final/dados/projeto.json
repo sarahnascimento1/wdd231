@@ -1,0 +1,201 @@
+{
+    "verao":{
+        "descricao":"Cores vibrantes e quentes, que lembram sol e energia.",
+        "icone":"./imagens/sol.svg",
+        "cores": [
+            {"nome":"Amarelo sol", "cor":"#FFC83C"},
+            { "nome": "Coral", "cor": "#FF7F6B" },
+            { "nome": "Turquesa", "cor": "#2BAC8C" },
+            { "nome": "Azul céu", "cor": "#4FC3F7" }
+        ],
+
+        "roupa": [
+            {
+                "titulo": "Camiseta leve e shorts",
+                "descricao": "Tecidos como algodão e linho deixam o corpo respirar.",
+                "link": "https://www.google.com/search?q=looks+de+verao"
+            },
+            {
+                "titulo": "Chapéu e óculos de sol",
+                "descricao": "Proteção para os momentos ao ar livre.",
+                "link": "https://www.google.com/search?q=chapeu+de+praia+e+oculos+de+sol"
+            }
+        ],
+
+        "comida": [
+            {
+                "titulo": "Salada de frutas",
+                "descricao": "Leve e gelada para os dias quentes.",
+                "link": "https://www.google.com/search?q=receitas+de+salada+de+frutas"
+            },
+            {
+                "titulo": "Sorvete caseiro",
+                "descricao": "Uma sobremesa fácil para refrescar.",
+                "link": "https://www.google.com/search?q=receitas+de+sorvete+caseiro"
+            }
+        ],
+        "lugar": [
+            {
+                "titulo": "Praias",
+                "descricao": "Vá cedo ou no fim da tarde, longe do sol forte.",
+                "link": "https://www.google.com/maps/search/?api=1&query=praias+perto+de+mim"
+            },
+            {
+                "titulo": "Cachoeiras",
+                "descricao": "Ótimas para se refrescar ao ar livre.",
+                "link": "https://www.google.com/maps/search/?api=1&query=cachoeiras+perto+de+mim"
+            }
+        ]
+    },
+
+    "outono":{
+        "descricao": "Tons terrosos e quentes, inspirados nas folhas secas.",
+        "icone":"./imagens/folha.svg",
+        "cores": [
+            { "nome": "Laranja queimado", "cor": "#CC5500" },
+            { "nome": "Mostarda", "cor": "#E1AD01" },
+            { "nome": "Marrom", "cor": "#8B5A2B" },
+            { "nome": "Vinho", "cor": "#7B2D26" }
+        ],
+
+        "roupa": [
+            {
+                "titulo": "Camadas leves",
+                "descricao": "Camisa por baixo e casaquinho por cima para as variações do dia.",
+                "link": "https://www.google.com/search?q=looks+de+outono"
+            },
+            {
+                "titulo": "Calça e tênis",
+                "descricao": "Confortáveis para dias frescos.",
+                "link": "https://www.google.com/search?q=looks+casuais+de+outono"
+            }
+        ],
+
+        "comida": [
+            {
+                "titulo": "Sopa de legumes",
+                "descricao": "Reconfortante para os dias mais frescos.",
+                "link": "https://www.google.com/search?q=receitas+de+sopa+de+legumes"
+            },
+            {
+                "titulo": "Pão caseiro",
+                "descricao": "Combina com o clima ameno da estação.",
+                "link": "https://www.google.com/search?q=receitas+de+pao+caseiro"
+            }
+        ],
+        "lugar": [
+            {
+                "titulo": "Trilhas leves",
+                "descricao": "Temperatura agradável para caminhar.",
+                "link": "https://www.google.com/maps/search/?api=1&query=trilhas+perto+de+mim"
+            },
+            {
+                "titulo": "Cafeterias",
+                "descricao": "Um café quentinho em um lugar aconchegante.",
+                "link": "https://www.google.com/maps/search/?api=1&query=cafeterias+perto+de+mim"
+            }
+        ]
+    },
+
+     "inverno": {
+        "descricao": "Cores frias e profundas, com neutros elegantes.",
+        "icone":"./imagens/snow.svg",
+        "cores": [
+            { "nome": "Azul marinho", "cor": "#1F3A5F" },
+            { "nome": "Cinza", "cor": "#7A8793" },
+            { "nome": "Branco gelo", "cor": "#EAF2F8" },
+            { "nome": "Roxo profundo", "cor": "#4B3869" }
+        ],
+
+        "roupa": [
+            {
+                "titulo": "Casaco e blusa de lã",
+                "descricao": "Roupas mais grossas que seguram o calor do corpo.",
+                "link": "https://www.google.com/search?q=looks+de+inverno"
+            },
+            {
+                "titulo": "Gorro e cachecol",
+                "descricao": "Protegem as áreas que mais perdem calor.",
+                "link": "https://www.google.com/search?q=gorro+e+cachecol+de+inverno"
+            }
+        ],
+
+
+        "comida": [
+            {
+                "titulo": "Caldo verde",
+                "descricao": "Quente e nutritivo para os dias frios.",
+                "link": "https://www.google.com/search?q=receitas+de+caldo+verde"
+            },
+            {
+                "titulo": "Chocolate quente",
+                "descricao": "Clássico do inverno.",
+                "link": "https://www.google.com/search?q=receitas+de+chocolate+quente"
+            }
+        ],
+
+        "lugar": [
+            {
+                "titulo": "Museus",
+                "descricao": "Um passeio coberto para fugir do frio.",
+                "link": "https://www.google.com/maps/search/?api=1&query=museus+perto+de+mim"
+            },
+            {
+                "titulo": "Cinemas",
+                "descricao": "Ótimo para um dia gelado.",
+                "link": "https://www.google.com/maps/search/?api=1&query=cinemas+perto+de+mim"
+            }
+        ]
+    },
+
+    "primavera": {
+        "descricao": "Tons suaves e frescos, lembrando flores e folhas novas.",
+        "icone":"./imagens/primavera.svg",
+        "cores": [
+            { "nome": "Rosa", "cor": "#F7A8C4" },
+            { "nome": "Verde folha", "cor": "#7CC576" },
+            { "nome": "Lilás", "cor": "#C8A2D8" },
+            { "nome": "Amarelo claro", "cor": "#FFF3A3" }
+        ],
+
+        "roupa": [
+            {
+                "titulo": "Roupas leves e coloridas",
+                "descricao": "Combinam com os dias amenos da estação.",
+                "link": "https://www.google.com/search?q=looks+de+primavera"
+            },
+            {
+                "titulo": "Jaqueta fina",
+                "descricao": "Para as manhãs e noites mais frescas.",
+                "link": "https://www.google.com/search?q=jaqueta+fina+primavera"
+            }
+        ],
+
+        "comida": [
+            {
+                "titulo": "Salada colorida",
+                "descricao": "Aproveite os legumes e folhas da estação.",
+                "link": "https://www.google.com/search?q=receitas+de+salada+colorida"
+            },
+            {
+                "titulo": "Suco natural",
+                "descricao": "Fresco e cheio de frutas.",
+                "link": "https://www.google.com/search?q=receitas+de+suco+natural"
+            }
+        ],
+
+        "lugar": [
+            {
+                "titulo": "Jardins botânicos",
+                "descricao": "É a época das flores.",
+                "link": "https://www.google.com/maps/search/?api=1&query=jardim+botanico+perto+de+mim"
+            },
+            {
+                "titulo": "Parques para piquenique",
+                "descricao": "Clima ameno e dias mais longos.",
+                "link": "https://www.google.com/maps/search/?api=1&query=parques+perto+de+mim"
+            }
+        ]
+            
+    }
+}

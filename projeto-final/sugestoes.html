@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Sugestões do site LW Life by Weather</title>
+    <meta name="description" content="Sugestões sobre o que vestir comer ou para onde ir de acordo com a previsão do tempo">
+    <meta name="author" content="Sarah Nascimento">
+    <meta property="og:title" content="Desenvolvimento Frontend">
+    <meta property="og:description"
+        content="Página de sugestões de vestimenta, alimentação e lazer de acordo com o clima consultado">
+    <meta property="og:image" content="https://sarahnascimento1.github.io/wdd231/imagens/logo.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <link rel="icon" href="./imagens/favicon.ico">
+    <link rel="stylesheet" href="./estilo/tela-pequena.css">
+    <link rel="stylesheet" href="./estilo/tela-media.css">
+    <link rel="stylesheet" href="./estilo/tela-grande.css">
+
+    <script type="module" src="./scripts/sugestoes.js"></script>
+    <script src="./scripts/data-menu.js" defer></script>
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="marca">
+            <img src="./imagens/logo.png" alt="icone">
+
+        </div>
+
+        <button id="ham-btn" class="hamburguer" aria-label="Abrir menu" aria-expanded="false"
+            aria-controls="menu-principal"></button>
+
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sugestoes.html"aria-current="page">Sugestões</a></li>
+                <li><a href="descubra.html">Descubra</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="sugestao1">
+        <h1>Cores para cada estação do seu dia</h1>
+        <section id="paletas"></section>
+
+        <dialog id="paleta" aria-labelledby="titulo">
+            <h2 id="titulo"></h2>
+            <p id="descricao"></p>
+            <ul id="colors"></ul>
+            <button type="button" id="modal-fechar" class="botao">Fechar</button>
+        </dialog>
+
+       
+
+        <div class="conteudo">
+            <div class="esquerda">
+                <section id="roupas" class="bloco-sugestoes"></section>
+                
+                <section id="alimentos" class="bloco-sugestoes"></section>
+                
+                <section id="lugares" class="bloco-sugestoes"></section>
+            </div>
+
+            <section id="clima-atual" aria-live="polite"></section>
+        </div>
+
+       
+
+    </main>
+    <footer>
+        <p>© <span id="anoAtual"></span> Life by Weather | Sarah Nascimento | São Paulo</p>
+        <p>Última modificação:<span id="ultimaModificacao"></span></p>
+        <ul class="rede">
+            <li>
+                <a href="https://www.youtube.com/watch?v=_An_dlVOGfA" target="_blank" rel="noopener noreferrer"
+                    aria-label="Assistir no YouTube">
+                    <img class="icone" src="imagens/youtube.svg" alt="">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+
+</html>

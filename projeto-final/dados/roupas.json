@@ -1,0 +1,385 @@
+{
+    "1": {
+        "titulo": "Jaqueta jeans",
+        "categoria": "Casaco",
+        "descricao": "Clássica e fácil de combinar com quase tudo.",
+        "imagem": "./imagens/jaqueta-jeans.webp",
+        "estilo": [
+            "casual"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "neutras",
+            "pasteis"
+        ],
+        "estacoes": [
+            "outono",
+            "primavera"
+        ]
+    },
+    "2": {
+        "titulo": "Suéter de tricô",
+        "categoria": "Blusa",
+        "descricao": "Quente e aconchegante para os dias frios.",
+        "imagem": "./imagens/sueter-trico.webp",
+        "estilo": [
+            "casual",
+            "romantico"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "neutras",
+            "pasteis"
+        ],
+        "estacoes": [
+            "inverno",
+            "outono"
+        ]
+    },
+    "3": {
+        "titulo": "Casaco de lã",
+        "categoria": "Casaco",
+        "descricao": "Proteção contra o frio com visual elegante.",
+        "imagem": "./imagens/casaco-la.webp",
+        "estilo": [
+            "romantico",
+            "casual"
+        ],
+        "ocasiao": [
+            "trabalho",
+            "passeio"
+        ],
+        "cores": [
+            "neutras"
+        ],
+        "estacoes": [
+            "inverno"
+        ]
+    },
+    "4": {
+        "titulo": "Calça de moletom",
+        "categoria": "Calça",
+        "descricao": "Confortável para treinar ou ficar em casa no frio.",
+        "imagem": "./imagens/calca-moletom.webp",
+        "estilo": [
+            "esportivo",
+            "casual"
+        ],
+        "ocasiao": [
+            "dia a dia"
+        ],
+        "cores": [
+            "neutras",
+            "vibrantes"
+        ],
+        "estacoes": [
+            "inverno",
+            "outono"
+        ]
+    },
+    "5": {
+        "titulo": "Corta-vento",
+        "categoria": "Casaco",
+        "descricao": "Leve, impermeável e ótimo para atividades ao ar livre.",
+        "imagem": "./imagens/corta-vento.webp",
+        "estilo": [
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "vibrantes",
+            "neutras"
+        ],
+        "estacoes": [
+            "outono",
+            "inverno"
+        ]
+    },
+    "6": {
+        "titulo": "Camisa de linho",
+        "categoria": "Blusa",
+        "descricao": "Tecido fresco que fica bem no trabalho e no passeio.",
+        "imagem": "./imagens/camisa-linho.webp",
+        "estilo": [
+            "casual"
+        ],
+        "ocasiao": [
+            "trabalho",
+            "passeio"
+        ],
+        "cores": [
+            "neutras",
+            "pasteis"
+        ],
+        "estacoes": [
+            "primavera",
+            "verao"
+        ]
+    },
+    "7": {
+        "titulo": "Vestido midi floral",
+        "categoria": "Vestido",
+        "descricao": "Delicado e confortável para dias amenos.",
+        "imagem": "./imagens/vestido-midi.webp",
+        "estilo": [
+            "romantico"
+        ],
+        "ocasiao": [
+            "passeio",
+            "dia a dia"
+        ],
+        "cores": [
+            "pasteis",
+            "vibrantes"
+        ],
+        "estacoes": [
+            "primavera",
+            "verao"
+        ]
+    },
+    "8": {
+        "titulo": "Saia plissada",
+        "categoria": "Saia",
+        "descricao": "Movimento e leveza para um visual romântico.",
+        "imagem": "./imagens/saia-plissada.webp",
+        "estilo": [
+            "romantico"
+        ],
+        "ocasiao": [
+            "trabalho",
+            "passeio"
+        ],
+        "cores": [
+            "pasteis",
+            "neutras"
+        ],
+        "estacoes": [
+            "primavera",
+            "outono"
+        ]
+    },
+    "9": {
+        "titulo": "Cardigã leve",
+        "categoria": "Casaco",
+        "descricao": "Camada extra para variações de temperatura.",
+        "imagem": "./imagens/cardiga-leve.webp",
+        "estilo": [
+            "romantico",
+            "casual"
+        ],
+        "ocasiao": [
+            "trabalho",
+            "dia a dia"
+        ],
+        "cores": [
+            "pasteis",
+            "neutras"
+        ],
+        "estacoes": [
+            "outono",
+            "primavera"
+        ]
+    },
+    "10": {
+        "titulo": "Legging de treino",
+        "categoria": "Calça",
+        "descricao": "Flexível e confortável para se movimentar.",
+        "imagem": "./imagens/calca-leggin.webp",
+        "estilo": [
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia"
+        ],
+        "cores": [
+            "neutras",
+            "vibrantes"
+        ],
+        "estacoes": [
+            "outono",
+            "primavera",
+            "inverno"
+        ]
+    },
+    "11": {
+        "titulo": "Regata dry-fit",
+        "categoria": "Blusa",
+        "descricao": "Tecido que seca rápido e não esquenta.",
+        "imagem": "./imagens/regata-dry-fit.webp",
+        "estilo": [
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia"
+        ],
+        "cores": [
+            "vibrantes",
+            "neutras"
+        ],
+        "estacoes": [
+            "verao",
+            "primavera"
+        ]
+    },
+    "12": {
+        "titulo": "Short esportivo",
+        "categoria": "Short",
+        "descricao": "Leve e livre para os dias mais quentes.",
+        "imagem": "./imagens/short-esportivo.webp",
+        "estilo": [
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "vibrantes",
+            "neutras"
+        ],
+        "estacoes": [
+            "verao"
+        ]
+    },
+    "13": {
+        "titulo": "Bermuda de sarja",
+        "categoria": "Bermuda",
+        "descricao": "Prática para o calor sem perder o estilo.",
+        "imagem": "./imagens/bermuda-sarja.webp",
+        "estilo": [
+            "casual"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "neutras",
+            "vibrantes"
+        ],
+        "estacoes": [
+            "verao",
+            "primavera"
+        ]
+    },
+    "14": {
+        "titulo": "Camiseta de algodão",
+        "categoria": "Blusa",
+        "descricao": "Básico confortável que combina com tudo.",
+        "imagem": "./imagens/camiseta-algodao.webp",
+        "estilo": [
+            "casual",
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "neutras",
+            "vibrantes",
+            "pasteis"
+        ],
+        "estacoes": [
+            "verao",
+            "primavera",
+            "outono"
+        ]
+    },
+    "15": {
+        "titulo": "Calça de alfaiataria",
+        "categoria": "Calça",
+        "descricao": "Elegante para o trabalho ou estudos.",
+        "imagem": "./imagens/calca-azul.webp",
+        "estilo": [
+            "casual",
+            "romantico"
+        ],
+        "ocasiao": [
+            "trabalho"
+        ],
+        "cores": [
+            "neutras",
+            "pasteis"
+        ],
+        "estacoes": [
+            "outono",
+            "inverno",
+            "primavera"
+        ]
+    },
+    "16": {
+        "titulo": "Vestido leve de alças",
+        "categoria": "Vestido",
+        "descricao": "Fresco e solto para dias quentes.",
+        "imagem": "./imagens/vestido-liso.webp",
+        "estilo": [
+            "romantico",
+            "casual"
+        ],
+        "ocasiao": [
+            "passeio",
+            "dia a dia"
+        ],
+        "cores": [
+            "pasteis",
+            "vibrantes"
+        ],
+        "estacoes": [
+            "verao"
+        ]
+    },
+    "17": {
+        "titulo": "Bota de cano curto",
+        "categoria": "Calçado",
+        "descricao": "Protege do frio e dá acabamento ao visual.",
+        "imagem": "./imagens/bota.webp",
+        "estilo": [
+            "casual",
+            "romantico"
+        ],
+        "ocasiao": [
+            "trabalho",
+            "passeio"
+        ],
+        "cores": [
+            "neutras"
+        ],
+        "estacoes": [
+            "inverno",
+            "outono"
+        ]
+    },
+    "18": {
+        "titulo": "Tênis de corrida",
+        "categoria": "Calçado",
+        "descricao": "Amortecimento para treinos e caminhadas longas.",
+        "imagem": "./imagens/tenis.webp",
+        "estilo": [
+            "esportivo"
+        ],
+        "ocasiao": [
+            "dia a dia",
+            "passeio"
+        ],
+        "cores": [
+            "vibrantes",
+            "neutras"
+        ],
+        "estacoes": [
+            "verao",
+            "primavera",
+            "outono",
+            "inverno"
+        ]
+    }
+}
